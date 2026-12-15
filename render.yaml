@@ -24,5 +24,5 @@ databases:
   - name: radmanfood-db
     databaseName: radmanfood
     user: radmanfood
-    plan: basic-256mb
+    plan: free
     region: frankfurt
